@@ -10,8 +10,23 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+```
+t = ('a', 'n', 5, 8, 10, 'b')
 
+if 'n' in t:
+    print("'n' is present in the tuple")
+else:
+    print("'n' is not present in the tuple")
+
+if 8 in t:
+    print("8 is present in the tuple")
+else:
+    print("8 is not present in the tuple")
+```
 ## Output
-
+```
+'n' is present in the tuple
+8 is present in the tuple
+```
 ## Result
+Thus, the Python program to check whether the elements 'n' and 8 exist within a given tuple was executed successfully.
